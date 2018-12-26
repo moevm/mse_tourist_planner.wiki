@@ -6,4 +6,6 @@ https://github.com/moevm/mse_tourist_planner
 
 ## Ссылка на презентацию
 https://docs.google.com/presentation/d/1Eli4yH71d3xuCl4BYZThaVPnalyNjWCwZw01cPn65fY/edit#slide=id.p
+
+## 
 ![Фото исчезло](https://github.com/moevm/mse_tourist_planner/blob/master/tourist_planner/myapps/static/images/Screenshot%20from%202018-12-26%2004-19-48.png)
